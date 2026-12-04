@@ -1,0 +1,14 @@
+mkdir -p ~/server
+cd ~/server
+cat << 'EOF' > requirements.txt
+fastapi
+uvicorn
+openai
+groq
+edge-tts
+requests
+duckduckgo-search
+python-multipart
+EOF
+
+pip install --no-cache-dir -r requirements.t
